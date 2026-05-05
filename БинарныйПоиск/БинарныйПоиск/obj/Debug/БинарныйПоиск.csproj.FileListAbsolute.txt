@@ -1,0 +1,10 @@
+C:\Users\krolm\source\repos\БинарныйПоиск\БинарныйПоиск\bin\Debug\БинарныйПоиск.exe.config
+C:\Users\krolm\source\repos\БинарныйПоиск\БинарныйПоиск\bin\Debug\БинарныйПоиск.exe
+C:\Users\krolm\source\repos\БинарныйПоиск\БинарныйПоиск\bin\Debug\БинарныйПоиск.pdb
+C:\Users\krolm\source\repos\БинарныйПоиск\БинарныйПоиск\obj\Debug\БинарныйПоиск.csproj.AssemblyReference.cache
+C:\Users\krolm\source\repos\БинарныйПоиск\БинарныйПоиск\obj\Debug\БинарныйПоиск.Form1.resources
+C:\Users\krolm\source\repos\БинарныйПоиск\БинарныйПоиск\obj\Debug\БинарныйПоиск.Properties.Resources.resources
+C:\Users\krolm\source\repos\БинарныйПоиск\БинарныйПоиск\obj\Debug\БинарныйПоиск.csproj.GenerateResource.cache
+C:\Users\krolm\source\repos\БинарныйПоиск\БинарныйПоиск\obj\Debug\БинарныйПоиск.csproj.CoreCompileInputs.cache
+C:\Users\krolm\source\repos\БинарныйПоиск\БинарныйПоиск\obj\Debug\БинарныйПоиск.exe
+C:\Users\krolm\source\repos\БинарныйПоиск\БинарныйПоиск\obj\Debug\БинарныйПоиск.pdb
